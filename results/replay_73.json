@@ -1,0 +1,97 @@
+{
+  "mode": "offline",
+  "seed": 73,
+  "verified": 10,
+  "rows": [
+    {
+      "slot": 1,
+      "vision_xy_delta_mm": 0.0,
+      "pose": "upright",
+      "grasp_z_mm": 94,
+      "yaw_delta_deg": null,
+      "bilateral_ratio": 1.0,
+      "slot_error_mm": 0.227
+    },
+    {
+      "slot": 2,
+      "vision_xy_delta_mm": 0.0042,
+      "pose": "fallen",
+      "grasp_z_mm": 32,
+      "yaw_delta_deg": 0.0,
+      "bilateral_ratio": 1.0,
+      "slot_error_mm": 0.796
+    },
+    {
+      "slot": 3,
+      "vision_xy_delta_mm": 0.0191,
+      "pose": "fallen",
+      "grasp_z_mm": 32,
+      "yaw_delta_deg": 0.0095,
+      "bilateral_ratio": 1.0,
+      "slot_error_mm": 0.97
+    },
+    {
+      "slot": 4,
+      "vision_xy_delta_mm": 0.0158,
+      "pose": "upright",
+      "grasp_z_mm": 94,
+      "yaw_delta_deg": null,
+      "bilateral_ratio": 1.0,
+      "slot_error_mm": 0.442
+    },
+    {
+      "slot": 5,
+      "vision_xy_delta_mm": 0.0073,
+      "pose": "upright",
+      "grasp_z_mm": 94,
+      "yaw_delta_deg": null,
+      "bilateral_ratio": 1.0,
+      "slot_error_mm": 0.806
+    },
+    {
+      "slot": 6,
+      "vision_xy_delta_mm": 0.0007,
+      "pose": "fallen",
+      "grasp_z_mm": 32,
+      "yaw_delta_deg": 0.0004,
+      "bilateral_ratio": 1.0,
+      "slot_error_mm": 0.689
+    },
+    {
+      "slot": 7,
+      "vision_xy_delta_mm": 0.0092,
+      "pose": "fallen",
+      "grasp_z_mm": 32,
+      "yaw_delta_deg": 0.0094,
+      "bilateral_ratio": 1.0,
+      "slot_error_mm": 0.348
+    },
+    {
+      "slot": 8,
+      "vision_xy_delta_mm": 0.0028,
+      "pose": "upright",
+      "grasp_z_mm": 94,
+      "yaw_delta_deg": null,
+      "bilateral_ratio": 1.0,
+      "slot_error_mm": 0.388
+    },
+    {
+      "slot": 9,
+      "vision_xy_delta_mm": 0.0104,
+      "pose": "fallen",
+      "grasp_z_mm": 32,
+      "yaw_delta_deg": 0.01,
+      "bilateral_ratio": 1.0,
+      "slot_error_mm": 0.762
+    },
+    {
+      "slot": 10,
+      "vision_xy_delta_mm": 0.0074,
+      "pose": "upright",
+      "grasp_z_mm": 94,
+      "yaw_delta_deg": null,
+      "bilateral_ratio": 1.0,
+      "slot_error_mm": 0.42
+    }
+  ]
+}

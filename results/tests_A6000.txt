@@ -1,0 +1,35 @@
+test_cap_missing (__main__.Camera) ... ok
+test_depth_shape (__main__.Camera) ... ok
+test_found (__main__.Camera) ... ok
+test_frame_order_independence (__main__.Camera) ... ok
+test_full_batch (__main__.Camera) ... ok
+test_inverse (__main__.Camera) ... ok
+test_isolated_blue_disc (__main__.Camera) ... ok
+test_missing_mark (__main__.Camera) ... ok
+test_no_depth (__main__.Camera) ... ok
+test_profile_change (__main__.Camera) ... ok
+test_side_grasp (__main__.Camera) ... ok
+test_upright_missing_cap (__main__.Camera) ... ok
+test_wrong_cap_height (__main__.Camera) ... ok
+test_zero_depth_on_standing (__main__.Camera) ... ok
+test_ack_not_zero (__main__.Interlocks) ... ok
+test_drive_fault (__main__.Interlocks) ... ok
+test_no_ack (__main__.Interlocks) ... ok
+test_no_auto_resume (__main__.Interlocks) ... ok
+test_restart (__main__.Interlocks) ... ok
+test_single_request (__main__.Interlocks) ... ok
+test_stale_ack (__main__.Interlocks) ... ok
+test_coverage (__main__.Layout) ... ok
+test_gripper_orientation (__main__.Layout) ... ok
+test_ik (__main__.Layout) ... ok
+test_mixed_layout (__main__.Layout) ... ok
+test_reproducibility (__main__.Layout) ... ok
+test_slots (__main__.Layout) ... ok
+test_spawn_bounds_and_separation (__main__.Layout) ... ok
+test_upright_path (__main__.Layout) ... ok
+test_second_mixed_seed (__main__.SecondBatch) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 1.318s
+
+OK

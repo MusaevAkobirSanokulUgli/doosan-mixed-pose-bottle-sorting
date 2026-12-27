@@ -1,0 +1,654 @@
+{
+  "isaac_sim": [
+    {
+      "file": "scene.usdc",
+      "prims": 217,
+      "dependencies": [
+        "charuco.png"
+      ],
+      "missing": [],
+      "arm": [
+        "joint_1",
+        "joint_2",
+        "joint_3",
+        "joint_4",
+        "joint_5",
+        "joint_6"
+      ],
+      "jaws": [
+        "Jaw_L",
+        "Jaw_R"
+      ],
+      "cameras": [
+        "/World/Doosan/flange_link/RGBD/Imager",
+        "/World/Studio",
+        "/World/ThumbView"
+      ],
+      "flange_camera_mm": [
+        -0.0,
+        99.0,
+        54.0
+      ],
+      "bottles": [
+        {
+          "bottle": 1,
+          "xyz_mm": [
+            1167.54,
+            -41.62,
+            31.65
+          ],
+          "upright": 0.002965,
+          "slot_xy_mm": [
+            970.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 2,
+          "xyz_mm": [
+            1573.34,
+            51.6,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            970.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 3,
+          "xyz_mm": [
+            1958.52,
+            4.83,
+            31.64
+          ],
+          "upright": 0.002877,
+          "slot_xy_mm": [
+            875.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 4,
+          "xyz_mm": [
+            2361.16,
+            94.47,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            875.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 5,
+          "xyz_mm": [
+            2740.29,
+            -20.08,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            780.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 6,
+          "xyz_mm": [
+            3117.33,
+            -10.0,
+            31.65
+          ],
+          "upright": 0.002964,
+          "slot_xy_mm": [
+            780.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 7,
+          "xyz_mm": [
+            3485.95,
+            60.02,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            685.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 8,
+          "xyz_mm": [
+            3906.65,
+            89.71,
+            31.65
+          ],
+          "upright": 0.002962,
+          "slot_xy_mm": [
+            685.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 9,
+          "xyz_mm": [
+            4277.68,
+            2.94,
+            31.65
+          ],
+          "upright": 0.002965,
+          "slot_xy_mm": [
+            590.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 10,
+          "xyz_mm": [
+            4673.52,
+            -20.91,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            590.0,
+            -242.0
+          ]
+        }
+      ]
+    },
+    {
+      "file": "completed.usdc",
+      "prims": 217,
+      "dependencies": [
+        "charuco.png"
+      ],
+      "missing": [],
+      "arm": [
+        "joint_1",
+        "joint_2",
+        "joint_3",
+        "joint_4",
+        "joint_5",
+        "joint_6"
+      ],
+      "jaws": [
+        "Jaw_L",
+        "Jaw_R"
+      ],
+      "cameras": [
+        "/World/Doosan/flange_link/RGBD/Imager",
+        "/World/Studio",
+        "/World/ThumbView"
+      ],
+      "flange_camera_mm": [
+        -0.0,
+        99.0,
+        54.0
+      ],
+      "bottles": [
+        {
+          "bottle": 1,
+          "xyz_mm": [
+            971.53,
+            -398.27,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            970.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 2,
+          "xyz_mm": [
+            970.91,
+            -242.31,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            970.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 3,
+          "xyz_mm": [
+            876.03,
+            -398.02,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            875.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 4,
+          "xyz_mm": [
+            875.36,
+            -242.11,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            875.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 5,
+          "xyz_mm": [
+            780.17,
+            -398.49,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            780.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 6,
+          "xyz_mm": [
+            779.33,
+            -242.02,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            780.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 7,
+          "xyz_mm": [
+            684.88,
+            -398.18,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            685.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 8,
+          "xyz_mm": [
+            684.31,
+            -242.27,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            685.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 9,
+          "xyz_mm": [
+            590.49,
+            -397.99,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            590.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 10,
+          "xyz_mm": [
+            590.02,
+            -242.22,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            590.0,
+            -242.0
+          ]
+        }
+      ]
+    }
+  ],
+  "isaac_sim/seed_73": [
+    {
+      "file": "scene.usdc",
+      "prims": 217,
+      "dependencies": [
+        "charuco.png"
+      ],
+      "missing": [],
+      "arm": [
+        "joint_1",
+        "joint_2",
+        "joint_3",
+        "joint_4",
+        "joint_5",
+        "joint_6"
+      ],
+      "jaws": [
+        "Jaw_L",
+        "Jaw_R"
+      ],
+      "cameras": [
+        "/World/Doosan/flange_link/RGBD/Imager",
+        "/World/Studio",
+        "/World/ThumbView"
+      ],
+      "flange_camera_mm": [
+        -0.0,
+        99.0,
+        54.0
+      ],
+      "bottles": [
+        {
+          "bottle": 1,
+          "xyz_mm": [
+            1147.05,
+            74.64,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            970.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 2,
+          "xyz_mm": [
+            1542.1,
+            67.58,
+            31.65
+          ],
+          "upright": 0.002962,
+          "slot_xy_mm": [
+            970.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 3,
+          "xyz_mm": [
+            1919.14,
+            67.4,
+            31.65
+          ],
+          "upright": 0.002966,
+          "slot_xy_mm": [
+            875.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 4,
+          "xyz_mm": [
+            2307.72,
+            -27.28,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            875.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 5,
+          "xyz_mm": [
+            2701.15,
+            58.96,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            780.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 6,
+          "xyz_mm": [
+            3140.71,
+            -8.91,
+            31.65
+          ],
+          "upright": 0.002973,
+          "slot_xy_mm": [
+            780.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 7,
+          "xyz_mm": [
+            3500.15,
+            91.72,
+            31.65
+          ],
+          "upright": 0.002968,
+          "slot_xy_mm": [
+            685.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 8,
+          "xyz_mm": [
+            3870.36,
+            4.55,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            685.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 9,
+          "xyz_mm": [
+            4282.14,
+            5.8,
+            31.65
+          ],
+          "upright": 0.002965,
+          "slot_xy_mm": [
+            590.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 10,
+          "xyz_mm": [
+            4699.11,
+            83.22,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            590.0,
+            -242.0
+          ]
+        }
+      ]
+    },
+    {
+      "file": "completed.usdc",
+      "prims": 217,
+      "dependencies": [
+        "charuco.png"
+      ],
+      "missing": [],
+      "arm": [
+        "joint_1",
+        "joint_2",
+        "joint_3",
+        "joint_4",
+        "joint_5",
+        "joint_6"
+      ],
+      "jaws": [
+        "Jaw_L",
+        "Jaw_R"
+      ],
+      "cameras": [
+        "/World/Doosan/flange_link/RGBD/Imager",
+        "/World/Studio",
+        "/World/ThumbView"
+      ],
+      "flange_camera_mm": [
+        -0.0,
+        99.0,
+        54.0
+      ],
+      "bottles": [
+        {
+          "bottle": 1,
+          "xyz_mm": [
+            969.8,
+            -398.11,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            970.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 2,
+          "xyz_mm": [
+            969.21,
+            -242.08,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            970.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 3,
+          "xyz_mm": [
+            875.97,
+            -398.03,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            875.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 4,
+          "xyz_mm": [
+            875.33,
+            -242.3,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            875.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 5,
+          "xyz_mm": [
+            780.74,
+            -398.31,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            780.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 6,
+          "xyz_mm": [
+            779.31,
+            -242.02,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            780.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 7,
+          "xyz_mm": [
+            685.34,
+            -397.92,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            685.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 8,
+          "xyz_mm": [
+            684.77,
+            -242.31,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            685.0,
+            -242.0
+          ]
+        },
+        {
+          "bottle": 9,
+          "xyz_mm": [
+            589.25,
+            -398.12,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            590.0,
+            -398.0
+          ]
+        },
+        {
+          "bottle": 10,
+          "xyz_mm": [
+            590.24,
+            -242.35,
+            94.0
+          ],
+          "upright": 1.0,
+          "slot_xy_mm": [
+            590.0,
+            -242.0
+          ]
+        }
+      ]
+    }
+  ]
+}

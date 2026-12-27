@@ -1,0 +1,347 @@
+{
+  "seed": 73,
+  "calibration": {
+    "fit": 36,
+    "held_out": 12,
+    "max_mm": 0.23384708559160547,
+    "rms_mm": 0.11476389523594846,
+    "rms_3d_mm": 0.1380674910128728,
+    "max_3d_mm": 0.2883597627738104
+  },
+  "sim_s": 192.0,
+  "filled": 10,
+  "cycles": [
+    {
+      "slot": 1,
+      "xy_error_mm": 0.227058139103456,
+      "upright": 0.9999999999967192,
+      "xyz_mm": [
+        969.799,
+        -398.105,
+        94.0
+      ],
+      "pose_mm": [
+        811.0287132474383,
+        74.83205725896897
+      ],
+      "pose": "upright",
+      "grasp_z_mm": 94.0,
+      "yaw_deg": null,
+      "xy_vision_mm": 0.20045682893263517,
+      "yaw_error_deg": null,
+      "transfer_contact_ratio": 1.0,
+      "proof_z_mm": 126.003,
+      "stop_count": 1,
+      "elapsed_s": 18.7
+    },
+    {
+      "slot": 2,
+      "xy_error_mm": 0.7956205037712145,
+      "upright": 0.9999999999049233,
+      "xyz_mm": [
+        969.209,
+        -242.083,
+        94.0
+      ],
+      "pose_mm": [
+        813.2652268015802,
+        67.11050046082067
+      ],
+      "pose": "fallen",
+      "grasp_z_mm": 32.0,
+      "yaw_deg": 226.6321814161335,
+      "xy_vision_mm": 0.4386537038869799,
+      "yaw_error_deg": 0.028181544553118065,
+      "transfer_contact_ratio": 1.0,
+      "proof_z_mm": 63.499,
+      "stop_count": 1,
+      "elapsed_s": 18.1
+    },
+    {
+      "slot": 3,
+      "xy_error_mm": 0.9695141004598063,
+      "upright": 0.9999999995390797,
+      "xyz_mm": [
+        875.969,
+        -398.034,
+        93.999
+      ],
+      "pose_mm": [
+        799.4537521166584,
+        66.86375625677826
+      ],
+      "pose": "fallen",
+      "grasp_z_mm": 32.0,
+      "yaw_deg": 278.083314976339,
+      "xy_vision_mm": 0.8319748356758746,
+      "yaw_error_deg": 0.03855763284873588,
+      "transfer_contact_ratio": 1.0,
+      "proof_z_mm": 63.645,
+      "stop_count": 1,
+      "elapsed_s": 18.1
+    },
+    {
+      "slot": 4,
+      "xy_error_mm": 0.4419920273105953,
+      "upright": 0.999999999999963,
+      "xyz_mm": [
+        875.327,
+        -242.297,
+        94.0
+      ],
+      "pose_mm": [
+        798.731621569055,
+        -26.815533360684878
+      ],
+      "pose": "upright",
+      "grasp_z_mm": 94.0,
+      "yaw_deg": null,
+      "xy_vision_mm": 0.4732082594167907,
+      "yaw_error_deg": null,
+      "transfer_contact_ratio": 1.0,
+      "proof_z_mm": 126.013,
+      "stop_count": 1,
+      "elapsed_s": 19.0
+    },
+    {
+      "slot": 5,
+      "xy_error_mm": 0.80649199422952,
+      "upright": 0.9999999999647284,
+      "xyz_mm": [
+        780.744,
+        -398.312,
+        94.0
+      ],
+      "pose_mm": [
+        798.1907720286415,
+        59.096075865005346
+      ],
+      "pose": "upright",
+      "grasp_z_mm": 94.0,
+      "yaw_deg": null,
+      "xy_vision_mm": 0.12648321651306632,
+      "yaw_error_deg": null,
+      "transfer_contact_ratio": 1.0,
+      "proof_z_mm": 126.002,
+      "stop_count": 1,
+      "elapsed_s": 19.1
+    },
+    {
+      "slot": 6,
+      "xy_error_mm": 0.68875171925111,
+      "upright": 0.9999999999916582,
+      "xyz_mm": [
+        779.312,
+        -242.02,
+        94.0
+      ],
+      "pose_mm": [
+        819.9991715882387,
+        -8.559184530748464
+      ],
+      "pose": "fallen",
+      "grasp_z_mm": 32.0,
+      "yaw_deg": 59.41775256607276,
+      "xy_vision_mm": 1.337911998048975,
+      "yaw_error_deg": 0.04080316604704489,
+      "transfer_contact_ratio": 1.0,
+      "proof_z_mm": 63.537,
+      "stop_count": 1,
+      "elapsed_s": 18.3
+    },
+    {
+      "slot": 7,
+      "xy_error_mm": 0.34772947252866687,
+      "upright": 0.9999999999353062,
+      "xyz_mm": [
+        685.338,
+        -397.918,
+        94.0
+      ],
+      "pose_mm": [
+        806.4096958151008,
+        90.87246569095787
+      ],
+      "pose": "fallen",
+      "grasp_z_mm": 32.0,
+      "yaw_deg": 168.1455960599845,
+      "xy_vision_mm": 0.8903277808697743,
+      "yaw_error_deg": 0.03524153353543633,
+      "transfer_contact_ratio": 1.0,
+      "proof_z_mm": 63.647,
+      "stop_count": 1,
+      "elapsed_s": 18.0
+    },
+    {
+      "slot": 8,
+      "xy_error_mm": 0.3882503078917956,
+      "upright": 0.9999999999999912,
+      "xyz_mm": [
+        684.767,
+        -242.31,
+        94.0
+      ],
+      "pose_mm": [
+        820.3681313328829,
+        4.853441044247691
+      ],
+      "pose": "upright",
+      "grasp_z_mm": 94.0,
+      "yaw_deg": null,
+      "xy_vision_mm": 0.18952162395724118,
+      "yaw_error_deg": null,
+      "transfer_contact_ratio": 1.0,
+      "proof_z_mm": 126.003,
+      "stop_count": 1,
+      "elapsed_s": 18.8
+    },
+    {
+      "slot": 9,
+      "xy_error_mm": 0.7622578910969657,
+      "upright": 0.9999999999911,
+      "xyz_mm": [
+        589.248,
+        -398.124,
+        94.003
+      ],
+      "pose_mm": [
+        812.1937014431741,
+        6.3216415685139005
+      ],
+      "pose": "fallen",
+      "grasp_z_mm": 32.0,
+      "yaw_deg": 43.31072079441892,
+      "xy_vision_mm": 1.313623309821616,
+      "yaw_error_deg": 0.0248782928952382,
+      "transfer_contact_ratio": 1.0,
+      "proof_z_mm": 63.519,
+      "stop_count": 1,
+      "elapsed_s": 18.3
+    },
+    {
+      "slot": 10,
+      "xy_error_mm": 0.42020104698706645,
+      "upright": 0.9999999999999117,
+      "xyz_mm": [
+        590.236,
+        -242.348,
+        94.0
+      ],
+      "pose_mm": [
+        815.6969910147794,
+        83.51727025078617
+      ],
+      "pose": "upright",
+      "grasp_z_mm": 94.0,
+      "yaw_deg": null,
+      "xy_vision_mm": 0.27294910908992714,
+      "yaw_error_deg": null,
+      "transfer_contact_ratio": 1.0,
+      "proof_z_mm": 125.997,
+      "stop_count": 1,
+      "elapsed_s": 19.2
+    }
+  ],
+  "final": [
+    {
+      "slot": 1,
+      "xy_error_mm": 0.227058139103456,
+      "upright": 0.9999999999967192,
+      "xyz_mm": [
+        969.799,
+        -398.105,
+        94.0
+      ]
+    },
+    {
+      "slot": 2,
+      "xy_error_mm": 0.7956205037712145,
+      "upright": 0.9999999999049233,
+      "xyz_mm": [
+        969.209,
+        -242.083,
+        94.0
+      ]
+    },
+    {
+      "slot": 3,
+      "xy_error_mm": 0.9695141004598063,
+      "upright": 0.9999999995390797,
+      "xyz_mm": [
+        875.969,
+        -398.034,
+        93.999
+      ]
+    },
+    {
+      "slot": 4,
+      "xy_error_mm": 0.4419920273105953,
+      "upright": 0.999999999999963,
+      "xyz_mm": [
+        875.327,
+        -242.297,
+        94.0
+      ]
+    },
+    {
+      "slot": 5,
+      "xy_error_mm": 0.80649199422952,
+      "upright": 0.9999999999647284,
+      "xyz_mm": [
+        780.744,
+        -398.312,
+        94.0
+      ]
+    },
+    {
+      "slot": 6,
+      "xy_error_mm": 0.68875171925111,
+      "upright": 0.9999999999916582,
+      "xyz_mm": [
+        779.312,
+        -242.02,
+        94.0
+      ]
+    },
+    {
+      "slot": 7,
+      "xy_error_mm": 0.34772947252866687,
+      "upright": 0.9999999999353062,
+      "xyz_mm": [
+        685.338,
+        -397.918,
+        94.0
+      ]
+    },
+    {
+      "slot": 8,
+      "xy_error_mm": 0.3882503078917956,
+      "upright": 0.9999999999999912,
+      "xyz_mm": [
+        684.767,
+        -242.31,
+        94.0
+      ]
+    },
+    {
+      "slot": 9,
+      "xy_error_mm": 0.7622578910969657,
+      "upright": 0.9999999999911,
+      "xyz_mm": [
+        589.248,
+        -398.124,
+        94.003
+      ]
+    },
+    {
+      "slot": 10,
+      "xy_error_mm": 0.42020104698706645,
+      "upright": 0.9999999999999117,
+      "xyz_mm": [
+        590.236,
+        -242.348,
+        94.0
+      ]
+    }
+  ]
+}
