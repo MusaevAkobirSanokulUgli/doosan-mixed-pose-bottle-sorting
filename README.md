@@ -2,9 +2,9 @@
 
 Bottles arrive on a conveyor either standing or lying down, at random positions and angles. A Doosan M1013 recognizes each pose, chooses a matching grasp, turns fallen bottles upright and fills a 2 × 5 tray.
 
-[![Demo](media/demo.gif)](videos/Sort10_seed42.mp4)
+[![Demo](media/demo.gif)](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-mixed-pose-bottle-sorting@main/videos/Sort10_seed42.mp4)
 
-**[Watch the full video](videos/Sort10_seed42.mp4)** · [Side-by-side view of the two grasp strategies](videos/Grasps_seed42.mp4)
+**[Watch the full video](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-mixed-pose-bottle-sorting@main/videos/Sort10_seed42.mp4)** · [Side-by-side view of the two grasp strategies](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-mixed-pose-bottle-sorting@main/videos/Grasps_seed42.mp4)
 
 ![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-4.5-76B900) ![Python](https://img.shields.io/badge/Python-3-3776AB) ![Validation](https://img.shields.io/badge/validation-simulation-555)
 
